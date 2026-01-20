@@ -1,0 +1,15 @@
+.doc-layout {
+  display: flex;
+  min-height: calc(100vh - 80px);
+}
+
+.doc-layout-content {
+  flex: 1;
+  margin-left: 240px;
+}
+
+@media (max-width: 1024px) {
+  .doc-layout-content {
+    margin-left: 0;
+  }
+}

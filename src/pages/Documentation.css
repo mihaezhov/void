@@ -1,0 +1,281 @@
+.documentation {
+  width: 100%;
+  padding: 60px 0 120px 0;
+}
+
+.doc-header {
+  margin-bottom: 80px;
+  padding: 0 60px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.doc-category {
+  display: inline-block;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--void-gray);
+  font-weight: 500;
+  margin-bottom: 16px;
+  grid-column: 1;
+}
+
+.doc-title {
+  font-size: 72px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  margin-bottom: 24px;
+  line-height: 1.1;
+  grid-column: 1;
+}
+
+.doc-description {
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--void-black);
+  grid-column: 2;
+  grid-row: 2;
+}
+
+.doc-hero-image {
+  margin: 0 60px 80px;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.doc-hero-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.doc-content {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+}
+
+.doc-section {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.section-heading,
+.section-intro {
+  margin-left: 50%;
+}
+
+.section-heading {
+  font-size: 32px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.section-intro {
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--void-gray);
+  margin-top: -16px;
+}
+
+.principles-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  padding: 0 60px;
+}
+
+.principle-card {
+  padding: 32px;
+  background: var(--void-light-gray);
+  border-radius: 12px;
+  text-align: center;
+}
+
+.principle-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.principle-description {
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--void-gray);
+}
+
+.timing-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 0 60px;
+}
+
+.timing-item {
+  padding: 24px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 12px;
+}
+
+.timing-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.timing-name {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.timing-duration {
+  font-size: 14px;
+  padding: 4px 12px;
+  background: var(--void-light-gray);
+  border-radius: 6px;
+  font-family: 'Monaco', 'Courier New', monospace;
+}
+
+.timing-use {
+  font-size: 15px;
+  color: var(--void-gray);
+  margin-bottom: 8px;
+}
+
+.timing-easing {
+  font-size: 13px;
+  color: var(--void-gray);
+  font-family: 'Monaco', 'Courier New', monospace;
+}
+
+.example-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 32px;
+  padding: 0 60px;
+}
+
+.example-card {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.example-demo {
+  height: 200px;
+  background: var(--void-light-gray);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.demo-box {
+  width: 120px;
+  height: 80px;
+  background: var(--void-green);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--void-white);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.example-info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.example-title {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.example-code {
+  font-size: 13px;
+  color: var(--void-gray);
+  font-family: 'Monaco', 'Courier New', monospace;
+}
+
+.code-block {
+  background: #1a1a1a;
+  border-radius: 12px;
+  padding: 32px;
+  overflow-x: auto;
+  margin: 0 60px;
+}
+
+.code-block pre {
+  margin: 0;
+}
+
+.code-block code {
+  font-family: 'Monaco', 'Courier New', monospace;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #e0e0e0;
+}
+
+@media (max-width: 768px) {
+  .documentation {
+    padding: 40px 0 80px;
+  }
+
+  .doc-header {
+    padding: 0 24px;
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .doc-category,
+  .doc-title,
+  .doc-description {
+    grid-column: 1;
+  }
+
+  .doc-hero-image {
+    margin: 0 24px 60px;
+  }
+
+  .section-heading,
+  .section-intro {
+    margin-left: 0;
+    padding: 0 24px;
+  }
+
+  .principles-grid,
+  .example-grid,
+  .timing-list {
+    padding: 0 24px;
+  }
+
+  .code-block {
+    margin: 0 24px;
+  }
+
+  .doc-title {
+    font-size: 48px;
+  }
+
+  .doc-description {
+    font-size: 16px;
+  }
+
+  .section-heading {
+    font-size: 28px;
+  }
+
+  .principles-grid,
+  .example-grid {
+    grid-template-columns: 1fr;
+  }
+}

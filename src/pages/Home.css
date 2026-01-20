@@ -1,0 +1,136 @@
+.home {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.hero {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 120px 40px 80px;
+  text-align: center;
+}
+
+.hero-title {
+  font-size: 72px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  margin-bottom: 20px;
+  line-height: 1.1;
+}
+
+.hero-subtitle {
+  font-size: 24px;
+  color: var(--void-gray);
+  font-weight: 400;
+}
+
+.sections {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 40px 80px;
+  width: 100%;
+}
+
+.section {
+  margin-bottom: 100px;
+}
+
+.section-header {
+  margin-bottom: 40px;
+}
+
+.section-title {
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--void-gray);
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+
+.section-description {
+  font-size: 18px;
+  color: var(--void-black);
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 24px;
+}
+
+.card {
+  background: var(--void-white);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 16px;
+  padding: 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  cursor: pointer;
+}
+
+.card:hover {
+  border-color: var(--void-green);
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(0, 214, 50, 0.15);
+}
+
+.card:hover .card-arrow {
+  transform: translateX(4px);
+}
+
+.card-content {
+  flex: 1;
+}
+
+.card-title {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.card-description {
+  font-size: 15px;
+  color: var(--void-gray);
+  line-height: 1.5;
+}
+
+.card-arrow {
+  color: var(--void-green);
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  flex-shrink: 0;
+}
+
+.home-footer {
+  margin-top: auto;
+  padding: 40px;
+  text-align: center;
+  color: var(--void-gray);
+  font-size: 14px;
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+@media (max-width: 768px) {
+  .hero {
+    padding: 80px 24px 60px;
+  }
+
+  .hero-title {
+    font-size: 48px;
+  }
+
+  .hero-subtitle {
+    font-size: 18px;
+  }
+
+  .sections {
+    padding: 0 24px 60px;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}
